@@ -15,6 +15,7 @@ function getInitialTheme(): Theme {
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [scrollProgress, setScrollProgress] = useState(0);
   const [active, setActive] = useState<string>("home");
   const [theme, setTheme] = useState<Theme>(getInitialTheme);
 
@@ -26,7 +27,14 @@ export function SiteHeader() {
   };
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12);
+    const onScroll = () => {
+      setScrolled(window.scrollY > 12);
+      const scrollableHeight =
+        document.documentElement.scrollHeight - window.innerHeight;
+      setScrollProgress(
+        scrollableHeight > 0 ? window.scrollY / scrollableHeight : 0,
+      );
+    };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -77,6 +85,11 @@ export function SiteHeader() {
           : "border-b border-transparent",
       )}
     >
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-0.5 origin-left bg-primary transition-transform duration-150"
+        style={{ transform: `scaleX(${scrollProgress})` }}
+      />
       <div className="mx-auto grid h-16 max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 sm:h-20 sm:px-8">
         <a
           href="#home"

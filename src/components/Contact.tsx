@@ -50,22 +50,21 @@ export function Contact() {
       id="contact"
       index="06"
       label="Contact"
-      title="Have a project in mind? Let's build it."
-      intro="Tell me what you're building, and let's discuss how I can help."
+      title="Tell me what you’re working on."
+      intro="Share a little about your goals, timeline, and what you need. I’ll get back to you with a clear next step."
     >
       <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <Reveal className="panel flex flex-col p-6 sm:p-8">
           <div>
-            <h3 className="font-display text-xl font-semibold">Fastest way to reach me</h3>
+            <h3 className="font-display text-xl font-semibold">Let’s start with a conversation</h3>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              WhatsApp is the quickest channel for freelance work — send a short brief and I'll
-              reply with scope, timeline and next steps.
+              WhatsApp is the quickest way to reach me. Send a short project brief and I’ll reply to discuss the scope, timing, and next steps.
             </p>
             <ul className="mt-6 space-y-2.5">
               {[
-                "Clear scope and timeline before any work starts",
-                "Fully responsive builds, including Arabic RTL",
-                "Deployment and iteration handled end to end",
+                "A clear plan before development begins",
+                "Responsive design, including Arabic and RTL layouts",
+                "Support from first build through launch",
               ].map((point) => (
                 <li key={point} className="flex items-start gap-2.5 text-sm text-muted-foreground">
                   <span

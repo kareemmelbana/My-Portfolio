@@ -27,8 +27,8 @@ export function Services() {
       id="services"
       index="03"
       label="Services"
-      title="What I can build"
-      intro="Solutions designed around real business needs."
+      title="Ways I can move your business forward."
+      intro="Flexible web solutions shaped around your goals, your customers, and the way your business works."
     >
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {services.map((service, i) => {

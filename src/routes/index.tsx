@@ -11,9 +11,9 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { Skills } from "@/components/Skills";
 import { profile } from "@/data/portfolio";
 
-const title = "Kareem El-Bana | Software Engineer";
+const title = "Kareem Elbana | Fullstack Developer & Web Experiences";
 const description =
-  "Software Engineer building modern, high-performance web applications with React, TypeScript and Tailwind CSS. Freelance experience delivering responsive websites, web apps and e-commerce interfaces for real clients.";
+  "Kareem Elbana builds responsive full-stack websites, storefronts, and web applications for businesses using modern web technologies.";
 
 export const Route = createFileRoute("/")({
   component: Home,
@@ -25,7 +25,7 @@ export const Route = createFileRoute("/")({
       {
         name: "keywords",
         content:
-          "Software Engineer, React Developer, Frontend Developer, Web Applications, Freelance, Tailwind CSS, TypeScript, Kareem Elbana",
+          "Fullstack Developer, Web Development, React Developer, PHP, Business Websites, E-commerce, TypeScript, Kareem Elbana",
       },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
@@ -44,7 +44,7 @@ export const Route = createFileRoute("/")({
           "@type": "Person",
           name: "Kareem Elbana",
           alternateName: "Kareem El-Bana",
-          jobTitle: "Software Engineer",
+          jobTitle: "Fullstack Developer",
           email: `mailto:${profile.email}`,
           telephone: profile.phone,
           address: { "@type": "PostalAddress", addressLocality: "Mansoura", addressCountry: "EG" },

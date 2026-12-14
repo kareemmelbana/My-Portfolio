@@ -77,17 +77,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       meta: [
         { charSet: "utf-8" },
         { name: "viewport", content: "width=device-width, initial-scale=1" },
-        { title: "Kareem El-Bana | Software Engineer" },
+        { title: "Kareem Elbana | Fullstack Developer" },
         {
           name: "description",
           content:
-            "Software Engineer building modern, high-performance web applications with React and modern web technologies.",
+            "Responsive websites, storefronts, and web applications designed and built by Kareem Elbana.",
         },
         { name: "author", content: "Kareem Elbana" },
         { property: "og:site_name", content: "Kareem El-Bana" },
         { property: "og:type", content: "website" },
         { name: "twitter:card", content: "summary_large_image" },
-        { name: "theme-color", content: "#151a22" },
+        { name: "theme-color", content: "#171b25" },
       ],
       links: [
         { rel: "stylesheet", href: appCss },
@@ -122,7 +122,7 @@ function RootShell({ children }: { children: ReactNode }) {
       <body>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(() => { const key = "portfolio-theme"; const saved = localStorage.getItem(key); const theme = saved === "light" || saved === "dark" ? saved : "light"; document.documentElement.classList.toggle("dark", theme === "dark"); })();`,
+            __html: `(() => { const key = "portfolio-theme"; const saved = localStorage.getItem(key); const theme = saved === "light" || saved === "dark" ? saved : "dark"; document.documentElement.classList.toggle("dark", theme === "dark"); })();`,
           }}
         />
         {children}

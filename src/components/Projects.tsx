@@ -1,4 +1,4 @@
-import { ArrowUpRight, ChevronDown, ChevronUp, Github } from "lucide-react";
+import { ArrowUpRight, ChevronDown, ChevronUp } from "lucide-react";
 import { useState } from "react";
 
 import { cn } from "@/lib/utils";
@@ -18,15 +18,6 @@ function ProjectLinks({ project }: { project: Project }) {
       >
         Live Demo
         <ArrowUpRight aria-hidden className="size-4" />
-      </a>
-      <a
-        href={project.source}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="inline-flex items-center gap-1.5 rounded-full border border-border bg-surface-raised px-4 py-2 text-sm font-semibold text-foreground transition-colors hover:bg-secondary"
-      >
-        <Github aria-hidden className="size-4" />
-        Source Code
       </a>
     </div>
   );
@@ -51,7 +42,7 @@ function FeaturedCard({ project, index }: { project: Project; index: number }) {
   const flip = index % 2 === 1;
 
   return (
-    <Reveal className="panel overflow-hidden">
+    <Reveal className="panel group overflow-hidden transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:shadow-lift">
       <div className="grid lg:grid-cols-2">
         <div
           className={cn(
@@ -66,7 +57,7 @@ function FeaturedCard({ project, index }: { project: Project; index: number }) {
             height={800}
             loading="lazy"
             decoding="async"
-            className="absolute inset-0 size-full object-cover"
+            className="absolute inset-0 size-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.035]"
           />
         </div>
 
@@ -112,7 +103,7 @@ function FeaturedCard({ project, index }: { project: Project; index: number }) {
 
 function CompactCard({ project, delay }: { project: Project; delay: number }) {
   return (
-    <Reveal delay={delay} className="panel flex flex-col overflow-hidden">
+    <Reveal delay={delay} className="panel group flex flex-col overflow-hidden transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:shadow-lift">
       <img
         src={project.image}
         alt={project.alt}
@@ -120,7 +111,7 @@ function CompactCard({ project, delay }: { project: Project; delay: number }) {
         height={800}
         loading="lazy"
         decoding="async"
-        className="aspect-3/2 w-full object-cover"
+        className="aspect-3/2 w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.035]"
       />
       <div className="flex min-w-0 flex-1 flex-col p-6">
         <h3 className="font-display text-lg font-semibold">{project.name}</h3>
@@ -145,8 +136,8 @@ export function Projects() {
       id="projects"
       index="04"
       label="Projects"
-      title="Featured projects"
-      intro="Real websites and applications built for clients and coursework."
+      title="Selected work"
+      intro="A selection of storefronts, service websites, and digital experiences built around real user needs."
     >
       <div className="space-y-6">
         {featuredProjects.map((project, i) => (

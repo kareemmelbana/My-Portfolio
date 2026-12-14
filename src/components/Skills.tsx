@@ -8,8 +8,8 @@ export function Skills() {
       id="skills"
       index="02"
       label="Skills"
-      title="Tools I work with"
-      intro="A focused stack for building and shipping production web applications."
+      title="The right tools for a reliable result."
+      intro="A modern frontend toolkit for building responsive, maintainable websites and web applications."
     >
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {skillGroups.map((group, i) => (

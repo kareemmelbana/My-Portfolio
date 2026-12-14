@@ -6,7 +6,7 @@
 
 /*
  * Design system — Kareem Elbana portfolio.
- * Dark, engineering-grade surface with a single electric-blue accent.
+ * Professional dark studio palette with cool slate and blue accents.
  * All colors are oklch tokens. Never hardcode colors in components.
  */
 
@@ -46,77 +46,79 @@
   --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
 
-  --shadow-card:
-    0 1px 0 0 oklch(1 0 0 / 6%) inset, 0 20px 40px -24px oklch(0 0 0 / 70%);
-  --shadow-lift:
-    0 1px 0 0 oklch(1 0 0 / 8%) inset, 0 32px 64px -28px oklch(0 0 0 / 80%);
+  --shadow-card: 0 16px 40px -26px oklch(0.12 0.02 255 / 30%);
+  --shadow-lift: 0 22px 48px -24px oklch(0.12 0.02 255 / 42%);
 }
 
 :root {
-  --radius: 0.875rem;
+  --radius: 0.4rem;
 
-  --background: oklch(0.985 0.006 250);
-  --foreground: oklch(0.19 0.025 258);
+  --background: oklch(0.975 0.006 255);
+  --foreground: oklch(0.25 0.018 255);
 
   --surface: oklch(1 0 0);
-  --surface-raised: oklch(0.965 0.01 250);
+  --surface-raised: oklch(0.95 0.008 255);
 
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.19 0.025 258);
+  --card-foreground: oklch(0.25 0.018 255);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.19 0.025 258);
+  --popover-foreground: oklch(0.25 0.018 255);
 
-  --primary: oklch(0.68 0.17 245);
-  --primary-foreground: oklch(0.99 0.003 250);
+  --primary: oklch(0.52 0.13 250);
+  --primary-foreground: oklch(0.99 0.004 250);
 
-  --secondary: oklch(0.93 0.018 250);
-  --secondary-foreground: oklch(0.19 0.025 258);
+  --secondary: oklch(0.93 0.016 255);
+  --secondary-foreground: oklch(0.25 0.018 255);
 
-  --muted: oklch(0.94 0.012 250);
-  --muted-foreground: oklch(0.46 0.025 258);
+  --muted: oklch(0.95 0.008 255);
+  --muted-foreground: oklch(0.46 0.018 255);
 
-  --accent: oklch(0.92 0.025 245);
-  --accent-foreground: oklch(0.19 0.025 258);
+  --accent: oklch(0.93 0.016 255);
+  --accent-foreground: oklch(0.25 0.018 255);
 
   --destructive: oklch(0.62 0.21 25);
   --destructive-foreground: oklch(0.99 0.003 250);
 
-  --border: oklch(0.19 0.025 258 / 12%);
-  --input: oklch(0.19 0.025 258 / 18%);
-  --ring: oklch(0.68 0.17 245);
+  --border: oklch(0.25 0.018 255 / 12%);
+  --input: oklch(0.25 0.018 255 / 18%);
+  --ring: oklch(0.52 0.13 250);
 
-  --whatsapp: oklch(0.72 0.17 155);
+  --whatsapp: oklch(0.62 0.12 155);
   --whatsapp-foreground: oklch(0.99 0.003 250);
-  --grid-line: oklch(0.19 0.025 258 / 7%);
+  --grid-line: oklch(0.25 0.018 255 / 5%);
 }
 
 .dark {
-  --background: oklch(0.16 0.014 258);
-  --foreground: oklch(0.97 0.004 250);
+  --background: oklch(0.19 0.008 255);
+  --foreground: oklch(0.89 0.008 255);
 
-  --surface: oklch(0.2 0.016 258);
-  --surface-raised: oklch(0.235 0.018 258);
+  --surface: oklch(0.225 0.009 255);
+  --surface-raised: oklch(0.265 0.01 255);
 
-  --card: oklch(0.2 0.016 258);
-  --card-foreground: oklch(0.97 0.004 250);
-  --popover: oklch(0.2 0.016 258);
-  --popover-foreground: oklch(0.97 0.004 250);
+  --card: oklch(0.225 0.009 255);
+  --card-foreground: oklch(0.89 0.008 255);
+  --popover: oklch(0.225 0.009 255);
+  --popover-foreground: oklch(0.89 0.008 255);
 
-  --primary-foreground: oklch(0.16 0.03 250);
+  --primary: oklch(0.69 0.075 235);
+  --primary-foreground: oklch(0.17 0.012 255);
 
-  --secondary: oklch(0.26 0.018 258);
-  --secondary-foreground: oklch(0.97 0.004 250);
+  --secondary: oklch(0.29 0.012 255);
+  --secondary-foreground: oklch(0.89 0.008 255);
 
-  --muted: oklch(0.26 0.018 258);
-  --muted-foreground: oklch(0.72 0.014 253);
+  --muted: oklch(0.28 0.01 255);
+  --muted-foreground: oklch(0.7 0.012 255);
 
-  --accent: oklch(0.28 0.03 250);
-  --accent-foreground: oklch(0.97 0.004 250);
+  --accent: oklch(0.31 0.014 250);
+  --accent-foreground: oklch(0.89 0.008 255);
 
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 14%);
+  --border: oklch(0.72 0.012 255 / 13%);
+  --input: oklch(0.72 0.012 255 / 18%);
+  --ring: oklch(0.69 0.075 235);
+  --whatsapp: oklch(0.68 0.1 155);
+  --whatsapp-foreground: oklch(0.17 0.012 255);
   --whatsapp-foreground: oklch(0.17 0.03 160);
-  --grid-line: oklch(1 0 0 / 4%);
+  --grid-line: oklch(0.8 0.012 250 / 4%);
 }
 
 @layer base {
@@ -195,13 +197,46 @@
   box-shadow: var(--shadow-card);
 }
 
+@layer components {
+  .panel {
+    border-radius: 0.45rem;
+  }
+
+  .section-label {
+    color: var(--color-primary);
+  }
+
+  .dark .grid-backdrop {
+    mask-image: radial-gradient(
+      ellipse 80% 60% at 50% 0%,
+      black 8%,
+      transparent 76%
+    );
+  }
+
+  a,
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  a:not([class*="transition-"]),
+  button:not([class*="transition-"]) {
+    transition: color 180ms ease, background-color 180ms ease,
+      border-color 180ms ease, transform 180ms ease;
+  }
+
+  .panel img {
+    backface-visibility: hidden;
+  }
+}
+
 /* Scroll reveal — disabled entirely under reduced motion */
 @utility reveal {
   opacity: 0;
-  transform: translateY(18px);
+  transform: translateY(22px) scale(0.985);
   transition:
-    opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
-    transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
   will-change: opacity, transform;
 }
 

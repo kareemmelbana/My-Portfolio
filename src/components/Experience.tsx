@@ -8,8 +8,8 @@ export function Experience() {
       id="experience"
       index="05"
       label="Experience"
-      title="Experience & education"
-      intro="Real-world web projects delivered for clients through freelance work, alongside formal training and study."
+      title="From brief to a finished experience."
+      intro="I combine hands-on client work with a thoughtful, collaborative process to deliver websites ready for real customers."
     >
       <ol className="space-y-5">
         {experience.map((item, i) => (

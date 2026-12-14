@@ -3,7 +3,7 @@ export const WHATSAPP_MESSAGE =
 
 export const profile = {
   name: "Kareem Elbana",
-  title: "Software Engineer",
+  title: "Fullstack Developer",
   location: "Mansoura, Egypt",
   email: "Kareemmelbana@gmail.com",
   phone: "+20 122 753 2476",
@@ -15,8 +15,7 @@ export const profile = {
   khamsat: "https://khamsat.com/user/kareemmelbana",
   khamsatReviews: "https://khamsat.com/user/kareemmelbana/reviews",
   cv: "/files/Kareem-Elbana-CV.docx",
-  cvView:
-    "https://docs.google.com/document/d/1IPpAvd9SIhsmjf2gisiayIvJHB6D35CO/edit?usp=sharing&ouid=116468176290943777668&rtpof=true&sd=true",
+  cvView: "https://docs.google.com/document/d/1jveaBt3XbrPXp-9Nv8cIPUXU8jwo3ywD/edit",
   portrait: "/images/kareem.webp",
 } as const;
 
@@ -92,16 +91,15 @@ export type Project = {
   features: string[];
   tech: string[];
   demo: string;
-  source: string;
 };
 
 export const featuredProjects: Project[] = [
   {
     slug: "estore",
     name: "E-Store — E-Commerce Storefront",
-    role: "Software Engineer / Frontend Developer",
+    role: "Fullstack Developer",
     description:
-      "DEPI graduation project built with a team: product listing, shopping cart and user-facing pages, delivered in an Agile workflow.",
+      "A complete storefront experience with product discovery, cart interactions, and a responsive interface designed to make browsing feel simple.",
     image: "/images/projects/estore.jpg",
     alt: "E-commerce storefront interface showing a product grid on a dark background",
     features: [
@@ -113,18 +111,18 @@ export const featuredProjects: Project[] = [
     ],
     tech: ["React.js", "React Router", "Tailwind CSS", "Vercel"],
     demo: "https://ecommerce-storefront-gilt.vercel.app/",
-    source: "https://github.com/kareemmelbana",
   },
   {
     slug: "specialty-burger",
     name: "Specialty Burger",
-    role: "Freelance Frontend Developer",
+    role: "Freelance Fullstack Developer",
     description:
-      "Commercial restaurant website built for a freelance client to showcase their burger menu with a responsive, appetising layout.",
+      "A bold, responsive restaurant experience with an interactive menu for customers and a dedicated manager dashboard for overseeing the site.",
     image: "/images/projects/specialty-burger.jpg",
     alt: "Specialty burger restaurant website preview",
     features: [
       "Interactive burger menu",
+      "Dedicated manager dashboard",
       "Category & meal filtering",
       "Component-based UI",
       "Mobile-first responsive layout",
@@ -132,14 +130,13 @@ export const featuredProjects: Project[] = [
     ],
     tech: ["React.js", "Tailwind CSS", "Vercel"],
     demo: "https://specialty-burger.vercel.app/",
-    source: "https://github.com/kareemmelbana",
   },
   {
     slug: "nevermind-coffee",
     name: "Nevermind Coffee — Café Website",
-    role: "Freelance Frontend Developer",
+    role: "Freelance Fullstack Developer",
     description:
-      "Arabic RTL landing page for Nevermind Coffee in Abha, featuring menu browsing, customer reviews, location details, and direct WhatsApp ordering.",
+      "An Arabic-first café experience with a browsable menu, customer reviews, location details, and direct WhatsApp ordering.",
     image: "/images/projects/hero-nervand.jpg",
     alt: "Nevermind Coffee website landing page with Arabic RTL interface",
     features: [
@@ -151,18 +148,18 @@ export const featuredProjects: Project[] = [
     ],
     tech: ["React.js", "Tailwind CSS", "Vercel"],
     demo: "https://cafe-ashen-five.vercel.app/",
-    source: "https://github.com/kareemmelbana",
   },
   {
     slug: "jabr-menswear",
     name: "JABR — Men's Wear Storefront",
-    role: "Freelance Frontend Developer",
+    role: "Freelance Fullstack Developer",
     description:
-      "Modern e-commerce storefront for a men's clothing brand featuring product collections, winter piece customization, and a responsive shopping experience.",
+      "A polished menswear storefront with curated collections, seasonal edits, custom options, and a dedicated dashboard for the store manager.",
     image: "/images/projects/Warm Beige.jpg",
     alt: "JABR men's wear e-commerce website preview",
     features: [
       "Product catalog & collections",
+      "Dedicated manager dashboard",
       "Category & arrival filtering",
       "Winter piece customization",
       "Dynamic free-shipping threshold",
@@ -170,14 +167,13 @@ export const featuredProjects: Project[] = [
     ],
     tech: ["React.js", "Tailwind CSS", "Vercel"],
     demo: "https://jabr-menswear.vercel.app/",
-    source: "https://github.com/kareemmelbana",
 },
   {
     slug: "keyc",
     name: "Keyc — Securely Delivered",
-    role: "Software Engineer / Frontend Developer",
+    role: "Fullstack Developer",
     description:
-      "Product site for a secure delivery service, structured to walk visitors from the value proposition through to contact.",
+      "A focused product website that explains a secure delivery service clearly and guides visitors toward the next step.",
     image: "/images/projects/hero-keyc.jpg",
     alt: "Product website for a secure delivery service with a dark hero section",
     features: [
@@ -188,14 +184,13 @@ export const featuredProjects: Project[] = [
     ],
     tech: ["React.js", "JavaScript", "Tailwind CSS", "Vercel"],
     demo: "https://key-c-khamsat-1.vercel.app/Keyc-Securely-Delivered",
-    source: "https://github.com/kareemmelbana",
   },
   {
     slug: "loqmet-maleh-w-hali",
     name: "Loqmet Maleh W Hali — Digital Menu",
-    role: "Freelance Frontend Developer",
+    role: "Freelance Fullstack Developer",
     description:
-      "Interactive digital menu for Loqmet Maleh W Hali restaurant, showcasing sweet and savory dishes with images and prices for fast, phone-first browsing at the table.",
+      "A phone-first digital menu that helps guests browse dishes, descriptions, and prices quickly while dining.",
     image: "/images/projects/menu.jpg",
     alt: "Loqmet Maleh W Hali digital restaurant menu showing dish cards on a dark background",
     features: [
@@ -206,7 +201,6 @@ export const featuredProjects: Project[] = [
     ],
     tech: ["React.js", "JavaScript", "Tailwind CSS", "Vercel"],
     demo: "https://lequma-menu.vercel.app/",
-    source: "https://github.com/kareemmelbana",
   },
 ];
 
@@ -214,100 +208,97 @@ export const moreProjects: Project[] = [
   {
     slug: "bessa",
     name: "Bessa Project",
-    role: "Software Engineer / Frontend Developer",
+    role: "Fullstack Developer",
     description:
-      "Modern responsive website built to present a project clearly across desktop and mobile screens.",
+      "A responsive web experience with a clear visual hierarchy across desktop and mobile screens.",
     image: "/images/projects/hero-cat.jpg",
     alt: "Bessa project website preview",
     features: [],
     tech: ["React.js", "Tailwind CSS", "Vercel"],
     demo: "https://bessa-project.vercel.app/",
-    source: "https://github.com/kareemmelbana",
   },
   {
     slug: "homeclean",
     name: "Home Clean — Cleaning Service",
-    role: "Freelance Frontend Developer",
+    role: "Freelance Fullstack Developer",
     description:
-      "Responsive landing page for a home-cleaning service in Jazan: services, pricing, information and direct customer contact.",
+      "A service landing page that brings cleaning packages, pricing, and customer contact into one clear journey.",
     image: "/images/projects/maid.jpg",
     alt: "Home cleaning service landing page with service cards",
     features: [],
     tech: ["HTML5", "CSS3", "JavaScript"],
     demo: "https://kareemmelbana.github.io/Web/",
-    source: "https://github.com/kareemmelbana",
   },
   {
     slug: "restaurant",
     name: "Food Lover — Restaurant Website",
-    role: "Software Engineer / Frontend Developer",
+    role: "Fullstack Developer",
     description:
-      "Restaurant landing page with a full menu, special offers and photo gallery — hand-built and fully responsive.",
+      "A responsive restaurant site featuring the menu, special offers, and an image gallery in one inviting layout.",
     image: "/images/projects/home_bg.jpeg",
     alt: "Restaurant website landing page with hero food photography",
     features: [],
     tech: ["HTML5", "CSS3", "Responsive"],
     demo: "https://kareemmelbana.github.io/Resturant-Page",
-    source: "https://github.com/kareemmelbana/Resturant-Page",
   },
   {
     slug: "coffee-shop",
     name: "Coffee Shop",
-    role: "Software Engineer / Frontend Developer",
+    role: "Fullstack Developer",
     description:
-      "Coffee shop website with a warm, responsive presentation for the brand, menu and customer experience.",
+      "A warm café website that introduces the brand and makes its menu easy to explore across devices.",
     image: "/images/projects/coffee-home.jpg",
     alt: "Coffee shop website project preview",
     features: [],
     tech: ["HTML5", "CSS3", "JavaScript"],
     demo: "https://kareemmelbana.github.io/coffe-shop/",
-    source: "https://github.com/kareemmelbana",
   },
   {
     slug: "nahr-alsoyoula-logistics",
     name: "Nahr Alsoyoula Logistics",
-    role: "Freelance Frontend Developer",
+    role: "Freelance Fullstack Developer",
     description:
-      "Professional logistics website focused on services, trust and straightforward customer contact.",
+      "A clear logistics website that presents services, builds trust, and helps prospective customers get in touch.",
     image: "/images/projects/Nahr-Alsoyoula.png",
     alt: "Logistics website project preview",
     features: [],
     tech: ["React.js", "Tailwind CSS", "Vercel"],
     demo: "https://nahr-alsoyoula-logistics.vercel.app/",
-    source: "https://github.com/kareemmelbana",
   },
 ];
 
 export const experience = [
   {
-    tag: "Freelance",
+    tag: "Client Work",
     period: "2025 — Present",
-    role: "Freelance Software Engineer",
-    org: "Self-employed · Independent",
+    role: "Independent Fullstack Developer",
+    org: "Freelance · Web solutions for businesses and founders",
     points: [
-      "Build client websites and web apps with React, Tailwind CSS and vanilla HTML/CSS/JS.",
-      "Deliver fully responsive layouts and right-to-left Arabic interfaces.",
-      "Handle the full cycle: design hand-off, development, deployment and iteration.",
+      "Work directly with clients to understand their goals and turn project requirements into a clear plan.",
+      "Build responsive full-stack websites and web applications, including customer experiences and manager dashboards.",
+      "Handle delivery from implementation through deployment, then refine the product based on client feedback.",
     ],
   },
   {
     tag: "Training",
-    period: "June 2025 — December 2025",
-    role: "React Development Track",
-    org: "Digital Egypt Pioneers Initiative (DEPI) — Round 3",
+    period: "Oct 2026 — Dec 2026",
+    role: "Fullstack Web Development Track (PHP) — Trainee",
+    org: "National Telecommunication Institute (NTI) · 120 training hours",
     points: [
-      "Developed responsive React applications with a component-based architecture.",
-      "Applied hooks, client-side routing, REST API integration and state management (Context / Redux).",
-      "Collaborated using Git & GitHub with branching strategies and pull requests.",
+      "Developed a practical foundation in building full-stack web experiences with PHP.",
+      "Explored how front-end interfaces connect with server-side logic to support dynamic websites.",
+      "Practiced organizing, testing, and refining web features through a structured development workflow.",
     ],
   },
   {
-    tag: "Education",
-    period: "2024 — Expected 2028",
-    role: "BSc in Computer Science",
-    org: "Faculty of Computer and Information Science — Mansoura University",
+    tag: "Professional Development",
+    period: "June 2025 — December 2025",
+    role: "React Development Program",
+    org: "Digital Egypt Pioneers Initiative (DEPI) · Round 3",
     points: [
-      "Studying software engineering fundamentals, algorithms and data structures.",
+      "Built responsive React interfaces with reusable, component-based architecture.",
+      "Worked with hooks, routing, REST APIs, and state management using Context and Redux.",
+      "Practiced collaborative workflows with Git, GitHub, branches, and pull requests.",
     ],
   },
 ] as const;

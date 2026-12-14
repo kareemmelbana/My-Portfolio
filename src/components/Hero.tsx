@@ -21,34 +21,30 @@ export function Hero() {
         className="pointer-events-none absolute left-1/2 top-[-18rem] size-[36rem] -translate-x-1/2 rounded-full bg-primary/12 blur-[120px]"
       />
 
-      <div className="relative mx-auto w-full max-w-6xl px-5 pb-20 pt-28 sm:px-8 sm:pb-24 sm:pt-36 lg:pb-32 lg:pt-44">
-        <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-16">
+      <div className="relative mx-auto w-full max-w-7xl px-5 pb-20 pt-28 sm:px-8 sm:pb-24 sm:pt-36 lg:pb-32 lg:pt-40">
+        <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-20">
           <div className="min-w-0">
             <Reveal>
-              <p className="inline-flex max-w-full items-center gap-2 rounded-full border border-border bg-surface/70 px-3.5 py-1.5 text-xs font-medium text-muted-foreground sm:text-sm">
+              <p className="inline-flex max-w-full items-center gap-2 border-l-2 border-primary pl-3 font-mono text-xs font-semibold uppercase tracking-[0.16em] text-primary sm:text-sm">
                 <span
                   aria-hidden
-                  className="size-2 shrink-0 rounded-full bg-primary shadow-[0_0_0_3px] shadow-primary/20"
+                  className="size-2 shrink-0 rounded-full bg-primary"
                 />
                 <span className="truncate">
-                  {profile.name} · {profile.title} · Available for freelance
-                  work
+                  Fullstack developer · Mansoura, Egypt
                 </span>
               </p>
             </Reveal>
 
             <Reveal delay={60}>
-              <h1 className="mt-6 text-[2.1rem] font-bold leading-[1.08] sm:text-5xl lg:text-6xl">
-                Software Engineer building modern,{" "}
-                <span className="text-primary">high-performance</span> web
-                applications.
+              <h1 className="mt-6 max-w-3xl text-[2.7rem] font-bold leading-[0.98] tracking-[-0.055em] sm:text-6xl lg:text-[5.25rem]">
+                Thoughtful websites. <span className="text-primary">Built to work.</span>
               </h1>
             </Reveal>
 
             <Reveal delay={120}>
               <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-                I turn ideas into responsive, scalable, and user-focused digital
-                experiences.
+                I help businesses turn their ideas into clear, responsive web experiences that bring customers closer.
               </p>
             </Reveal>
 
@@ -131,16 +127,16 @@ export function Hero() {
           </div>
 
           <Reveal delay={160} className="min-w-0">
-            <figure className="panel mx-auto w-full max-w-sm overflow-hidden p-3 lg:max-w-none">
+            <figure className="panel group mx-auto w-full max-w-sm overflow-hidden p-2 lg:max-w-none">
               <img
                 src={profile.portrait}
-                alt={`Portrait of ${profile.name}, software engineer`}
+                alt={`Portrait of ${profile.name}, fullstack developer`}
                 width={800}
                 height={1000}
                 fetchPriority="high"
-                className="aspect-4/5 w-full rounded-lg object-cover"
+                className="aspect-4/5 w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
               />
-              <figcaption className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 px-1 pb-1 pt-4">
+              <figcaption className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 px-2 pb-2 pt-4">
                 <div className="min-w-0">
                   <p className="truncate font-display text-base font-semibold">
                     {profile.name}

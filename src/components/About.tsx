@@ -25,15 +25,14 @@ export function About() {
       id="about"
       index="01"
       label="About"
-      title="I turn ideas into software that feels effortless."
-      intro="Graduate of the Digital Egypt Pioneers Initiative (DEPI) Round 3 React Track, delivering freelance web projects for clients through Khamsat."
+      title="Your next idea, built for the people who will use it."
+      intro="I partner with businesses and independent founders to shape clear, responsive web experiences—from the first sketch to launch."
     >
       <div className="grid gap-5 md:grid-cols-3">
         <Reveal className="panel p-6 sm:p-7">
-          <h3 className="font-display text-lg font-semibold">Who I am</h3>
+          <h3 className="font-display text-lg font-semibold">A practical creative partner</h3>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-            Computer Science student and Software Engineer focused on building modern web
-            applications and digital experiences.
+            I’m Kareem, a fullstack developer focused on turning business goals into useful, polished web experiences. I care about the details people feel: clear content, smooth interactions, and interfaces that make the next step obvious.
           </p>
           <div className="mt-5 flex flex-wrap gap-x-4 gap-y-2">
             <a
@@ -56,10 +55,9 @@ export function About() {
         </Reveal>
 
         <Reveal delay={80} className="panel p-6 sm:p-7">
-          <h3 className="font-display text-lg font-semibold">What I do</h3>
+          <h3 className="font-display text-lg font-semibold">What I can help with</h3>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-            I build responsive websites, interactive web applications, landing pages, and modern
-            digital experiences.
+            From a first impression to a complete web product, I build experiences that look considered and work smoothly on every screen.
           </p>
           <ul className="mt-5 flex flex-wrap gap-2">
             {whatIDo.map((item) => (
@@ -74,9 +72,9 @@ export function About() {
         </Reveal>
 
         <Reveal delay={160} className="panel p-6 sm:p-7">
-          <h3 className="font-display text-lg font-semibold">My approach</h3>
+          <h3 className="font-display text-lg font-semibold">A clear process</h3>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-            Work shipped for real clients — scoped, built and handed over directly.
+            Good work starts with understanding what your customers need and what your business wants to achieve.
           </p>
           <ul className="mt-5 space-y-2.5">
             {approach.map((item) => (
