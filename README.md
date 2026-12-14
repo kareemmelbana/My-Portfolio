@@ -1,100 +1,86 @@
-# Kareem Elbana - Software Engineer Portfolio
+# Kareem Elbana — Developer Portfolio
 
-A modern, responsive portfolio for Kareem Elbana, Software Engineer. The site presents skills, services, featured projects, experience, and direct contact options in a polished single-page experience.
+A responsive portfolio website for **Kareem Elbana**, a fullstack developer based in Mansoura, Egypt. It brings together selected work, services, technical skills, professional experience, and ways to get in touch.
 
-## Live Features
+## What’s inside
 
-- Premium responsive hero section
-- About, skills, services, projects, and experience sections
-- Featured project previews with live demos
-- Email, phone, WhatsApp, GitHub, LinkedIn, and Khamsat links
-- Downloadable CV
-- SEO metadata and structured person data
-- Accessible navigation and skip-to-content support
-- Smooth reveal animations and mobile-friendly layouts
+- Responsive single-page portfolio with light and dark themes
+- Project highlights with live demos, source links, and technology details
+- About, skills, services, experience, and contact sections
+- CV links, social profiles, email, phone, and WhatsApp contact
+- Search metadata and structured person data
+- Keyboard-friendly navigation, skip link, and reduced-motion support
+- Scroll reveals, project image interactions, and a reading progress indicator
 
-## Tech Stack
+## Built with
 
-- React 19
-- TanStack Start
-- TanStack Router
-- TypeScript
-- Vite
-- Tailwind CSS 4
-- Radix UI
-- Lucide React
-- Cloudflare Nitro preset
+- React 19 and TypeScript
+- TanStack Start and TanStack Router
+- Vite and Tailwind CSS 4
+- Radix UI primitives and Lucide icons
+- Nitro for server output; the default build target is Cloudflare Workers
 
-## Getting Started
+## Run locally
 
-### Prerequisites
+### Requirements
 
 - Node.js 20 or newer
-- npm or Bun
+- npm (or Bun)
 
-### Installation
+### Install dependencies
 
 ```bash
 npm install
 ```
 
-### Development
+### Start the development server
 
 ```bash
 npm run dev
 ```
 
-Open the local address printed by Vite in your browser.
+Open the local URL shown in the terminal.
 
-## Available Commands
+## Available commands
 
-```bash
-npm run dev       # Start the development server
-npm run build     # Create a production build
-npm run preview   # Preview the production build locally
-npm run lint      # Run ESLint
-npm run format    # Format the project with Prettier
-```
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server |
+| `npm run build` | Create a production build |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Check the project with ESLint |
+| `npm run format` | Format project files with Prettier |
 
-When Bun is available, the equivalent commands can be run with `bun run`.
-
-## Project Structure
+## Project layout
 
 ```text
 src/
-  components/        # Portfolio sections and reusable UI components
-  data/
-    portfolio.ts     # Profile, skills, services, projects, and contact data
-  routes/
-    __root.tsx       # Application shell and global metadata
-    index.tsx        # Portfolio home route
-  styles.css         # Global styles
+  components/       Portfolio sections and shared UI
+  data/portfolio.ts Profile, navigation, skills, services, projects, and experience
+  lib/              Shared application utilities and error handling
+  routes/           TanStack Start routes and application shell
+  styles.css        Design tokens, global styles, and animations
 public/
-  images/            # Profile and project images
-  files/             # Downloadable CV
+  files/            Downloadable CV
+  images/           Profile and project images
 ```
 
-## Updating Portfolio Content
+## Update portfolio content
 
-Most portfolio content is centralized in `src/data/portfolio.ts`, including:
+Most site content lives in [`src/data/portfolio.ts`](src/data/portfolio.ts): profile details, contact links, skills, services, projects, and experience. The homepage and its SEO metadata are in [`src/routes/index.tsx`](src/routes/index.tsx); document-level metadata and the application shell are in [`src/routes/__root.tsx`](src/routes/__root.tsx).
 
-- Profile and contact details
-- Social links
-- Skills and service categories
-- Featured projects
-- Statistics
+Place profile and project images in `public/images/`, and downloadable files in `public/files/`. Reference public assets from the app with paths such as `/images/kareem.webp`.
 
-Page metadata and structured SEO data are in `src/routes/index.tsx`. Shared document metadata and global styles are in `src/routes/__root.tsx` and `src/styles.css`.
+## Build and deploy
 
-## Deployment
-
-The Vite configuration uses TanStack Start with the Nitro Cloudflare Module preset. Build the project with:
+Create and preview a production build with:
 
 ```bash
 npm run build
+npm run preview
 ```
 
-Deploy the generated output through your Cloudflare Workers or Pages deployment workflow.
+The Nitro configuration uses the Cloudflare Workers preset by default and switches to Vercel when the `VERCEL` environment variable is set. Choose the matching deployment workflow for your hosting provider.
 
 ## Contact
 
