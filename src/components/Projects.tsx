@@ -1,7 +1,6 @@
 import { ArrowUpRight, ChevronDown, ChevronUp } from "lucide-react";
 import { useState } from "react";
 
-import { cn } from "@/lib/utils";
 import { featuredProjects, moreProjects, type Project } from "@/data/portfolio";
 
 import { Reveal } from "./Reveal";
@@ -14,7 +13,7 @@ function ProjectLinks({ project }: { project: Project }) {
         href={project.demo}
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-flex items-center gap-1.5 rounded-full bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
+        className="project-link"
       >
         Live Demo
         <ArrowUpRight aria-hidden className="size-4" />
@@ -25,7 +24,7 @@ function ProjectLinks({ project }: { project: Project }) {
 
 function TechList({ tech }: { tech: string[] }) {
   return (
-    <ul className="mt-5 flex flex-wrap gap-2">
+    <ul className="mt-4 flex flex-wrap gap-2">
       {tech.map((t) => (
         <li
           key={t}
@@ -38,72 +37,9 @@ function TechList({ tech }: { tech: string[] }) {
   );
 }
 
-function FeaturedCard({ project, index }: { project: Project; index: number }) {
-  const flip = index % 2 === 1;
-
-  return (
-    <Reveal className="panel group overflow-hidden transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:shadow-lift">
-      <div className="grid lg:grid-cols-2">
-        <div
-          className={cn(
-            "relative min-h-56 sm:min-h-72 lg:min-h-full",
-            flip && "lg:order-2",
-          )}
-        >
-          <img
-            src={project.image}
-            alt={project.alt}
-            width={1200}
-            height={800}
-            loading="lazy"
-            decoding="async"
-            className="absolute inset-0 size-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.035]"
-          />
-        </div>
-
-        <div className="min-w-0 p-6 sm:p-8 lg:p-10">
-          <p className="section-label">Featured · 0{index + 1}</p>
-          <h3 className="mt-3 font-display text-xl font-bold sm:text-2xl">
-            {project.name}
-          </h3>
-          <p className="mt-2 text-sm font-medium text-primary">
-            {project.role}
-          </p>
-          <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-            {project.description}
-          </p>
-
-          {project.features.length > 0 ? (
-            <div className="mt-6">
-              <h4 className="section-label">Key features</h4>
-              <ul className="mt-3 grid gap-2 sm:grid-cols-2">
-                {project.features.map((f) => (
-                  <li
-                    key={f}
-                    className="flex items-start gap-2.5 text-sm text-muted-foreground"
-                  >
-                    <span
-                      aria-hidden
-                      className="mt-1.5 size-1.5 shrink-0 rounded-full bg-primary"
-                    />
-                    {f}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ) : null}
-
-          <TechList tech={project.tech} />
-          <ProjectLinks project={project} />
-        </div>
-      </div>
-    </Reveal>
-  );
-}
-
 function CompactCard({ project, delay }: { project: Project; delay: number }) {
   return (
-    <Reveal delay={delay} className="panel group flex flex-col overflow-hidden transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:shadow-lift">
+    <Reveal delay={delay} className="project-card flex flex-col overflow-hidden">
       <img
         src={project.image}
         alt={project.alt}
@@ -111,10 +47,10 @@ function CompactCard({ project, delay }: { project: Project; delay: number }) {
         height={800}
         loading="lazy"
         decoding="async"
-        className="aspect-3/2 w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.035]"
+        className="aspect-3/2 w-full object-cover"
       />
       <div className="flex min-w-0 flex-1 flex-col p-6">
-        <h3 className="font-display text-lg font-semibold">{project.name}</h3>
+        <h3 className="font-display text-xl font-semibold">{project.name}</h3>
         <p className="mt-1.5 text-xs font-medium text-primary">
           {project.role}
         </p>
@@ -139,9 +75,9 @@ export function Projects() {
       title="Selected work"
       intro="A selection of storefronts, service websites, and digital experiences built around real user needs."
     >
-      <div className="space-y-6">
+      <div className="grid gap-5 md:grid-cols-2">
         {featuredProjects.map((project, i) => (
-          <FeaturedCard key={project.slug} project={project} index={i} />
+          <CompactCard key={project.slug} project={project} delay={(i % 2) * 60} />
         ))}
       </div>
 

@@ -24,7 +24,7 @@ export function Section({
     <section
       id={id}
       aria-labelledby={`${id}-heading`}
-      className={cn("scroll-mt-24 border-t border-border/70 py-20 sm:py-24 lg:py-32", className)}
+      className={cn("scroll-mt-24 border-t border-border/70 py-16 sm:py-20 lg:py-24", className)}
     >
       <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
         <Reveal className="max-w-2xl">

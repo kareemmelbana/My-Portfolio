@@ -8,12 +8,12 @@ export function Experience() {
       id="experience"
       index="05"
       label="Experience"
-      title="From brief to a finished experience."
+      title="Experience & training."
       intro="I combine hands-on client work with a thoughtful, collaborative process to deliver websites ready for real customers."
     >
       <ol className="space-y-5">
         {experience.map((item, i) => (
-          <Reveal key={item.role} delay={i * 80} as="li" className="panel p-6 sm:p-8">
+          <Reveal key={item.role} delay={i * 80} as="li" className="timeline-entry">
             <div className="grid gap-6 lg:grid-cols-[12rem_minmax(0,1fr)]">
               <div className="min-w-0">
                 <span className="inline-flex rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">

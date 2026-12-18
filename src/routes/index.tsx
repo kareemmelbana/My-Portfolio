@@ -11,7 +11,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { Skills } from "@/components/Skills";
 import { profile } from "@/data/portfolio";
 
-const title = "Kareem Elbana | Fullstack Developer & Web Experiences";
+const title = "Kareem Elbana | Software Engineer";
 const description =
   "Kareem Elbana builds responsive full-stack websites, storefronts, and web applications for businesses using modern web technologies.";
 

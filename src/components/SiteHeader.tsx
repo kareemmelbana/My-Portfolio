@@ -15,7 +15,6 @@ function getInitialTheme(): Theme {
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [scrollProgress, setScrollProgress] = useState(0);
   const [active, setActive] = useState<string>("home");
   const [theme, setTheme] = useState<Theme>(getInitialTheme);
 
@@ -29,11 +28,7 @@ export function SiteHeader() {
   useEffect(() => {
     const onScroll = () => {
       setScrolled(window.scrollY > 12);
-      const scrollableHeight =
-        document.documentElement.scrollHeight - window.innerHeight;
-      setScrollProgress(
-        scrollableHeight > 0 ? window.scrollY / scrollableHeight : 0,
-      );
+
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -48,9 +43,13 @@ export function SiteHeader() {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setOpen(false);
     };
+    const desktop = window.matchMedia("(min-width: 1024px)");
+    const closeOnDesktop = () => { if (desktop.matches) setOpen(false); };
+    desktop.addEventListener("change", closeOnDesktop);
     window.addEventListener("keydown", onKey);
     return () => {
       document.body.style.overflow = previous;
+      desktop.removeEventListener("change", closeOnDesktop);
       window.removeEventListener("keydown", onKey);
     };
   }, [open]);
@@ -85,11 +84,6 @@ export function SiteHeader() {
           : "border-b border-transparent",
       )}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-0.5 origin-left bg-primary transition-transform duration-150"
-        style={{ transform: `scaleX(${scrollProgress})` }}
-      />
       <div className="mx-auto grid h-16 max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 sm:h-20 sm:px-8">
         <a
           href="#home"
@@ -163,7 +157,7 @@ export function SiteHeader() {
       <div
         id="mobile-menu"
         hidden={!open}
-        className="border-t border-border bg-background lg:hidden"
+        className="mobile-nav-panel border-t border-border bg-background lg:hidden"
       >
         <nav
           aria-label="Mobile"
@@ -175,7 +169,8 @@ export function SiteHeader() {
                 <a
                   href={`#${link.id}`}
                   onClick={() => setOpen(false)}
-                  className="block rounded-lg px-2 py-3 text-base font-medium text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+                  aria-current={active === link.id ? "location" : undefined}
+                  className="mobile-nav-link block rounded-lg px-3 py-3 text-base font-medium text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
                 >
                   {link.label}
                 </a>
